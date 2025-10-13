@@ -1,2 +1,2 @@
 # git_test
-Helo Odin!
+Hello Odin!
